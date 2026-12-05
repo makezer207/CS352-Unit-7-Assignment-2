@@ -11,7 +11,7 @@ public class BlahBlah {
 	public static void main(String[] args) throws FileNotFoundException {
 		List<String> words = new ArrayList<>();
 
-		try (Scanner scanner = new Scanner(new File("sample.txt"))) {
+		try (Scanner scanner = new Scanner(new File("TheGreatGatsby.txt"))) {
 			while (scanner.hasNext()) {
 				String word = scanner.next().replaceAll(".,!?" , "").toLowerCase(Locale.ROOT);
 
@@ -23,6 +23,6 @@ public class BlahBlah {
 		
 		
 		System.out.println("Total words: " + words.size());
-		
+
 	}
 }
