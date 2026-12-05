@@ -29,6 +29,8 @@ public class BlahBlah {
 			}
 		}
 
+		long startTime = System.nanoTime();
+
 		TreeMap<String, Integer> wordCount = new TreeMap<>();
 
 		for (String word : words) {
@@ -63,5 +65,9 @@ public class BlahBlah {
 		for (Map.Entry<String, Integer> entry : topFiveWords) {
 			System.out.println(entry.getKey() + ": " + entry.getValue());
 		}
+
+		long endTime = System.nanoTime();
+		double elapsedTimeMilliseconds = (endTime - startTime) / 1_000_000.0;
+		System.out.printf("\nTreeMap Elapsed time: %.3f ms%n" , elapsedTimeMilliseconds);
 	}
 }
